@@ -1,16 +1,29 @@
-## Hi there 👋
+# Merhaba! Ben Hazal 👋
 
-<!--
-**Hazalb06/Hazalb06** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Bartın Üniversitesi - Yapay Zeka Operatörlüğü öğrencisiyim.
 
-Here are some ideas to get you started:
+Yapay zeka, yazılım ve teknoloji alanlarına ilgi duyuyorum. Üniversite eğitimim boyunca teknik becerilerimi geliştirmeye, yeni teknolojiler keşfetmeye ve öğrendiklerimi projelere dönüştürmeye odaklanıyorum.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🌱 Şu anda öğreniyorum
+- Python
+- Yapay Zeka ve Makine Öğrenmesi
+- Yazılım Geliştirme
+- Algoritma ve Problem Çözme
+
+### 💻 İlgi Alanlarım
+- Yapay Zeka
+- Yazılım Geliştirme
+- Teknoloji ve İnovasyon
+- Proje Geliştirme
+
+### 🚀 Üzerinde Çalıştığım Projeler
+- Abonem – Abonelik ve Ödeme Takip Asistanı
+
+### 🎯 Hedeflerim
+- Yazılım alanında güçlü bir teknik temel oluşturmak.
+- Yapay zeka alanında uzmanlaşmak.
+- Gerçek dünya problemlerine yönelik projeler geliştirmek.
+- Ulusal ve uluslararası deneyimler kazanmak.
+
+---
+*"Her gün yeni bir şey öğren, her projede biraz daha geliş."*
